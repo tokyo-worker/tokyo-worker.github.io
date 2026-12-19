@@ -4,6 +4,13 @@ title: "Gibbons, Ross & Shanken (1989) \"A Test of the Efficiency of a Given Por
 date: 2026-11-23 00:00:00 +0900
 categories: [金融経済学, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Michael R. Gibbons, Stephen A. Ross, Jay Shanken"
+  year: 1989
+  title: "A Test of the Efficiency of a Given Portfolio"
+  source: "Econometrica"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

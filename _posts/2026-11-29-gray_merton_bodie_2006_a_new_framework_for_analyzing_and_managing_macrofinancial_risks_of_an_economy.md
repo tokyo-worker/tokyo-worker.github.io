@@ -4,6 +4,13 @@ title: "Gray, Merton & Bodie (2006) \"A New Framework for Analyzing and Managing
 date: 2026-11-29 00:00:00 +0900
 categories: [マクロ経済学, 金融工学・システミックリスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Dale F. Gray, Robert C. Merton, Zvi Bodie"
+  year: 2006
+  title: "A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy"
+  source: "NBER Working Paper (No. 12637)"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

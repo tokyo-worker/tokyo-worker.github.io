@@ -6,6 +6,13 @@ categories: [数理ファイナンス, 金利の期間構造]
 math: true
 paper_summary: "短期金利が平均回帰するガウス過程に従い、すべての国債の割引価格が同値マルチンゲール測度の下でマルチンゲールになる（無裁定）という仮定から、国債の価格と利回り曲線を導く。順イールド・逆イールド・ハンプ型の形、長期金利が短期金利より安定であること、期間プレミアムによる上乗せ、長期債価格の凸性を説明する。"
 paper_position: "この記事は、この論文の背景にある数理モデルを、式・前提・記号・導出を中心に早見表として整理した記事です。"
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Oldrich Vasicek"
+  year: 1977
+  title: "An Equilibrium Characterization of the Term Structure（単体および財政IBC・信用創造との統合モデル含む）"
+  source: "Journal of Financial Economics"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

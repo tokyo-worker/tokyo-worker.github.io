@@ -4,6 +4,13 @@ title: "Diamond & Mirrlees (1971) \"Optimal Taxation and Public Production I: Pr
 date: 2026-11-29 00:00:00 +0900
 categories: [公共経済学, 最適課税理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Peter A. Diamond, James A. Mirrlees"
+  year: 1971
+  title: "Optimal Taxation and Public Production I: Production Efficiency"
+  source: "The American Economic Review"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

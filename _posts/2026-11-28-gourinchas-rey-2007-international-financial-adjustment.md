@@ -4,6 +4,13 @@ title: "Gourinchas & Rey (2007) \"International Financial Adjustment\"、Journal
 date: 2026-11-28 00:00:00 +0900
 categories: [国際金融, 対外バランス]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Pierre-Olivier Gourinchas, Hélène Rey"
+  year: 2007
+  title: "International Financial Adjustment"
+  source: "Journal of Political Economy"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

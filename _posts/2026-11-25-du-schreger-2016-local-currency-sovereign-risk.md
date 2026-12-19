@@ -4,6 +4,13 @@ title: "Du & Schreger (2016) \"Local Currency Sovereign Risk\"、Journal of Fina
 date: 2026-11-25 00:00:00 +0900
 categories: [国際金融, ソブリンリスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Wenxin Du, Jesse Schreger"
+  year: 2016
+  title: "Local Currency Sovereign Risk"
+  source: "The Journal of Finance"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

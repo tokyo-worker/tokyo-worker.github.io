@@ -4,6 +4,13 @@ title: "Rebelo (1991) \"Long-Run Policy Analysis and Long-Run Growth\"、Journal
 date: 2026-11-29 00:00:00 +0900
 categories: [マクロ経済学, 内生的成長理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Sergio Rebelo"
+  year: 1991
+  title: "Long-Run Policy Analysis and Long-Run Growth"
+  source: "Journal of Political Economy"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

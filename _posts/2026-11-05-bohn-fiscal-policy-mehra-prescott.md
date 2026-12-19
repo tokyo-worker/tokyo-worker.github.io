@@ -4,6 +4,13 @@ title: "Bohn (1997) \"Fiscal Policy and the Mehra-Prescott Puzzle\", UCSB Workin
 date: 2026-11-05 00:00:00 +0900
 categories: [マクロ経済学, 財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Henning Bohn"
+  year: 1997
+  title: "Fiscal Policy and the Mehra-Prescott Puzzle: On the Welfare Implications of Budget Deficits when Real Interest Rates are Low"
+  source: "UCSB Working Paper"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

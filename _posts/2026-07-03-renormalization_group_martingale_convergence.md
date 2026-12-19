@@ -4,6 +4,13 @@ title: "時間スケールのくりこみ群とマルチンゲール収束定理
 date: 2026-07-03 00:00:00 +0900
 categories: [確率過程, 市場マイクロストラクチャー]
 math: true
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "複数研究の統合モデル（Wilson 1971, Uhlenbeck & Ornstein 1930, Lo & MacKinlay 1988 等）"
+  year: 2026
+  title: "時間スケールのくりこみ群とマルチンゲール収束定理：Theoretical Minimum"
+  source: "標準モデル・統合解説・目次"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 # 時間スケールのくりこみ群とマルチンゲール収束定理

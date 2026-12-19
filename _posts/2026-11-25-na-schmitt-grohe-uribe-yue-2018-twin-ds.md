@@ -4,6 +4,13 @@ title: "Na, Schmitt-Grohé, Uribe & Yue (2018) \"The Twin Ds: Optimal Default an
 date: 2026-11-25 00:00:00 +0900
 categories: [国際金融, ソブリンリスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Seunghoon Na, Stephanie Schmitt-Grohé, Martín Uribe, Vivian Yue"
+  year: 2018
+  title: "The Twin Ds: Optimal Default and Devaluation"
+  source: "American Economic Review"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

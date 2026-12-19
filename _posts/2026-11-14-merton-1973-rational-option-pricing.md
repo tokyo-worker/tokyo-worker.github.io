@@ -4,6 +4,13 @@ title: "Merton (1973) \"Theory of Rational Option Pricing\"、Bell Journal of Ec
 date: 2026-11-14 00:00:00 +0900
 categories: [金融, オプション価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert C. Merton"
+  year: 1973
+  title: "Theory of Rational Option Pricing"
+  source: "The Bell Journal of Economics and Management Science"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

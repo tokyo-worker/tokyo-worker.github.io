@@ -4,6 +4,13 @@ title: "Abel (2001) \"The Effects of Investing Social Security Funds in the Stoc
 date: 2026-11-28 00:00:00 +0900
 categories: [公共経済学, 社会保障]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Andrew B. Abel"
+  year: 2001
+  title: "The Effects of Investing Social Security Funds in the Stock Market When Fixed Costs Prevent Some Households from Holding Stocks"
+  source: "American Economic Review"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

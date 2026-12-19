@@ -4,6 +4,13 @@ title: "Olivera (1967) \"Money, Prices and Fiscal Lags: A Note on the Dynamics o
 date: 2026-11-08 00:00:00 +0900
 categories: [マクロ経済学, インフレーション]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Julio H. G. Olivera"
+  year: 1967
+  title: "Money, Prices and Fiscal Lags: A Note on the Dynamics of Inflation"
+  source: "Banca Nazionale del Lavoro Quarterly Review"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

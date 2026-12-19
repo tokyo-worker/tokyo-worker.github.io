@@ -4,6 +4,13 @@ title: "政治的陰謀論の認識論と社会的メカニズム：Sunstein & V
 date: 2026-10-28 00:00:00 +0900
 categories: [数理モデル, 意思決定論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Cass R. Sunstein, Adrian Vermeule / Juha Räikkä"
+  year: 2009
+  title: "Conspiracy Theories: Causes and Cures / On Political Conspiracy Theories（政治的陰謀論の対立軸）"
+  source: "Journal of Political Philosophy"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 # 政治的陰謀論の認識論と社会的メカニズム：Sunstein & Vermeule (2009) と Räikkä (2009) の対立軸を中心に

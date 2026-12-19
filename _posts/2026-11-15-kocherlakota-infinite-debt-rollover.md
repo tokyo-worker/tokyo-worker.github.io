@@ -4,6 +4,13 @@ title: "Kocherlakota (2023) \"Infinite Debt Rollover in Stochastic Economies\"�
 date: 2026-11-15 00:00:00 +0900
 categories: [マクロ経済学, 公債バブル]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Narayana R. Kocherlakota"
+  year: 2023
+  title: "Infinite Debt Rollover in Stochastic Economies"
+  source: "Econometrica"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

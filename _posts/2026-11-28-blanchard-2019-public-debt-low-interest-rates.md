@@ -4,6 +4,13 @@ title: "Blanchard (2019) \"Public Debt and Low Interest Rates\"、American Econo
 date: 2026-11-28 00:00:00 +0900
 categories: [マクロ経済学, 公債の経済学]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Olivier Blanchard"
+  year: 2019
+  title: "Public Debt and Low Interest Rates"
+  source: "American Economic Review"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

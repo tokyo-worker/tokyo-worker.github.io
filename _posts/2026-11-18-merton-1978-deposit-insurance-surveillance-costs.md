@@ -4,6 +4,13 @@ title: "Merton (1978) \"On the Cost of Deposit Insurance When There Are Surveill
 date: 2026-11-18 00:00:00 +0900
 categories: [金融, 預金保険]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert C. Merton"
+  year: 1978
+  title: "On the Cost of Deposit Insurance When There Are Surveillance Costs"
+  source: "Journal of Business"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

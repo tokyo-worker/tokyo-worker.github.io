@@ -4,6 +4,13 @@ title: "サージェントの12の教訓の理論的最小限モデル：数理�
 date: 2026-11-26 00:00:00 +0900
 categories: [経済学, 理論的最小限モデル]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Thomas J. Sargent"
+  year: 2007
+  title: "University of California at Berkeley graduation speech（「サージェントの12の教訓」）"
+  source: "講演原稿（各教訓の最小数理モデル化）"
+  tag: "一般均衡・RBC/NK・公共投資"
 ---
 
 {% raw %}

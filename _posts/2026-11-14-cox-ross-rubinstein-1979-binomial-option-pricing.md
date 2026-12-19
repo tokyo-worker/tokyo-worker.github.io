@@ -4,6 +4,13 @@ title: "Cox, Ross & Rubinstein (1979) \"Option Pricing: A Simplified Approach\"�
 date: 2026-11-14 00:00:00 +0900
 categories: [金融経済学, オプション価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "John C. Cox, Stephen A. Ross, Mark Rubinstein"
+  year: 1979
+  title: "Option Pricing: A Simplified Approach"
+  source: "Journal of Financial Economics"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

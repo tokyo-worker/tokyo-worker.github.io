@@ -4,6 +4,13 @@ title: "George-Marios Angeletos, Chen Lian, and Christian K. Wolf(2024) \"Can De
 date: 2026-10-18 00:00:00 +0900
 categories: [Macroeconomics, Fiscal Policy]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "George-Marios Angeletos, Chen Lian, Christian K. Wolf"
+  year: 2023
+  title: "Can Deficits Finance Themselves?"
+  source: "NBER Working Paper (No. 31185) / Econometrica (2024)"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Gapen, Gray, Lim & Xiao (2008) \"Measuring and Analyzing Sovereign Risk 
 date: 2026-11-16 00:00:00 +0900
 categories: [金融, ソブリンリスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Michael Gapen, Dale Gray, Cheng Hoon Lim, Yingbin Xiao"
+  year: 2008
+  title: "Measuring and Analyzing Sovereign Risk with Contingent Claims"
+  source: "IMF Staff Papers"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

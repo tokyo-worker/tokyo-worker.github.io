@@ -4,6 +4,13 @@ title: "Bachelier (1900) \"Théorie de la spéculation\"、Annales scientifiques
 date: 2026-11-07 00:00:00 +0900
 categories: [金融, 確率モデル]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Louis Bachelier"
+  year: 1900
+  title: "Théorie de la spéculation"
+  source: "Annales scientifiques de l'École Normale Supérieure"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Lucas (1978) \"Asset Prices in an Exchange Economy\"、Econometrica: 数
 date: 2026-11-06 00:00:00 +0900
 categories: [経済学, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert E. Lucas, Jr."
+  year: 1978
+  title: "Asset Prices in an Exchange Economy"
+  source: "Econometrica"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

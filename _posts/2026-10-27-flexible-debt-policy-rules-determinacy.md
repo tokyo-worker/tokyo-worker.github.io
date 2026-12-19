@@ -4,6 +4,13 @@ title: "Morimoto & Takizawa (2026) \"Flexible debt policy rules and equilibrium 
 date: 2026-10-27 00:00:00 +0900
 categories: [経済学, マクロ経済学]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Keiichi Morimoto, Reo Takizawa"
+  year: 2026
+  title: "Flexible debt policy rules and equilibrium determinacy in a small open economy"
+  source: "ワーキングペーパー"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

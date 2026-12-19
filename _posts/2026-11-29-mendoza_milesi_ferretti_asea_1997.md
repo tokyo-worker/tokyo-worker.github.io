@@ -4,6 +4,13 @@ title: "Mendoza, Milesi-Ferretti & Asea (1997) \"On the ineffectiveness of tax p
 date: 2026-11-29 00:00:00 +0900
 categories: [マクロ経済学, 財政・内生的成長理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Enrique G. Mendoza, Gian Maria Milesi-Ferretti, Patrick Asea"
+  year: 1997
+  title: "On the ineffectiveness of tax policy in altering long-run growth: Harberger's superneutrality conjecture"
+  source: "Journal of Public Economics"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

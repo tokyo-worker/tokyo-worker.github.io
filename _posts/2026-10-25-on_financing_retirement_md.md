@@ -6,6 +6,13 @@ categories: [マクロ経済学, 公共経済学]
 math: true
 paper_summary: "不均一な家計（生産性タイプ・年齢）、法人とその他の2つの企業部門、政府からなる重複世代（OLG）モデルで、高齢化のもとでの年金制度改革を分析する。給与税に頼る賦課方式から積立方式（貯蓄方式）へ移行すると、有形・無形の資本蓄積が誘発され、賃金とGNPが持続的に拡大する、というのが主な結論である。"
 paper_position: "この記事は、この論文の背景にある数理モデルを、式・前提・記号・導出を中心に早見表として整理した記事です。"
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Ellen R. McGrattan, Edward C. Prescott"
+  year: 2016
+  title: "On Financing Retirement with an Aging Population"
+  source: "NBER WP / Quantitative Economics (2017)"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

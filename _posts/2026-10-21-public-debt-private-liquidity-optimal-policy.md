@@ -4,6 +4,13 @@ title: "Angeletos–Collard–Dellas (2022) \"Public Debt as Private Liquidity: 
 date: 2026-10-21 00:00:00 +0900
 categories: [マクロ経済学, 最適財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "George-Marios Angeletos, Fabrice Collard, Harris Dellas"
+  year: 2022
+  title: "Public Debt as Private Liquidity: Optimal Policy"
+  source: "NBER Working Paper (No. 22794) / JPE (2023)"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

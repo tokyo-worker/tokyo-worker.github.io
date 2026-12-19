@@ -4,6 +4,13 @@ title: "Borensztein & Mauro (2004) \"The Case for GDP-Indexed Bonds\"、Economic
 date: 2026-12-01 00:00:00 +0900
 categories: [国際金融, ソブリン債務]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Eduardo Borensztein, Paolo Mauro"
+  year: 2004
+  title: "The Case for GDP-Indexed Bonds"
+  source: "Economic Policy"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

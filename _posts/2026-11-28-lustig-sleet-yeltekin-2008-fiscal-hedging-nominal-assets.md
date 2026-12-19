@@ -4,6 +4,13 @@ title: "Lustig, Sleet & Yeltekin (2008) \"Fiscal Hedging with Nominal Assets\"�
 date: 2026-11-28 00:00:00 +0900
 categories: [マクロ経済学, 最適財政金融政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Hanno Lustig, Christopher Sleet, Şevin Yeltekin"
+  year: 2008
+  title: "Fiscal Hedging with Nominal Assets"
+  source: "Journal of Monetary Economics"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

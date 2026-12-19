@@ -4,6 +4,13 @@ title: "Tobin (1958) \"Liquidity Preference as Behavior Towards Risk\"、Review 
 date: 2026-11-24 00:00:00 +0900
 categories: [金融論, ポートフォリオ選択]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "James Tobin"
+  year: 1958
+  title: "Liquidity Preference as Behavior Towards Risk"
+  source: "The Review of Economic Studies"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

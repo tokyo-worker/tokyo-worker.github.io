@@ -6,6 +6,13 @@ categories: [経済学, 財政・金融]
 math: true
 paper_authors: "Chien, Cole & Lustig"
 paper_year: 2023
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Yi-Li Chien, Harold L. Cole, Hanno Lustig"
+  year: 2023
+  title: "What about Japan?"
+  source: "NBER Working Paper (No. 31850)"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Bohn (2002) \"Government Asset and Liability Management in an Era of Van
 date: 2026-11-05 00:00:00 +0900
 categories: [マクロ経済学, 財政・公債管理]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Henning Bohn"
+  year: 2002
+  title: "Government Asset and Liability Management in an Era of Vanishing Public Debt"
+  source: "クリーブランド連銀会議報告論文"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

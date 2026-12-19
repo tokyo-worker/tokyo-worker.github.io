@@ -4,6 +4,13 @@ title: "Ohlson (1995) \"Earnings, Book Values, and Dividends in Equity Valuation
 date: 2026-11-07 00:00:00 +0900
 categories: [会計学, 株式評価]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "James A. Ohlson"
+  year: 1995
+  title: "Earnings, Book Values, and Dividends in Equity Valuation"
+  source: "Contemporary Accounting Research"
+  tag: "企業価値(MM・残余利益)"
 ---
 
 {% raw %}

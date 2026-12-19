@@ -4,6 +4,13 @@ title: "Atif Mian、Ludwig Straub、Amir Sufi(2021) \"A Goldilocks Theory of Fis
 date: 2026-10-20 00:00:00 +0900
 categories: [マクロ経済学, 財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Atif Mian, Ludwig Straub, Amir Sufi"
+  year: 2021
+  title: "A Goldilocks Theory of Fiscal Policy"
+  source: "NBER Conference Paper / AER (2025)"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

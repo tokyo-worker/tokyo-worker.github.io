@@ -4,6 +4,13 @@ title: "ブラケットクリープとオリベラ–タンジ効果の統合理
 date: 2026-06-11 00:00:00 +0900
 categories: [財政学, マクロ経済学]
 math: true
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "複数研究の統合モデル（Olivera 1967, Tanzi 1977, Cagan 1956 等）"
+  year: 2026
+  title: "ブラケットクリープとオリベラ–タンジ効果の統合理論：Theoretical Minimum"
+  source: "標準モデル・統合解説・目次"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 # ブラケットクリープとオリベラ–タンジ効果の統合理論

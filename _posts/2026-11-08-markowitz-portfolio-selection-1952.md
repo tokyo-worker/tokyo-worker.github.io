@@ -4,6 +4,13 @@ title: "Markowitz (1952) \"Portfolio Selection\"、Journal of Finance: 数理モ
 date: 2026-11-08 00:00:00 +0900
 categories: [金融, ポートフォリオ理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Harry Markowitz"
+  year: 1952
+  title: "Portfolio Selection"
+  source: "The Journal of Finance"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

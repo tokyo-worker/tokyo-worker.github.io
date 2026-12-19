@@ -6,6 +6,13 @@ categories: [数理ファイナンス, 金利・財政・中央銀行]
 math: true
 paper_summary: "Vasicek (1977) の期間構造、政府債務の通時的予算制約とTVC、国債の発行市場・流通市場と中央銀行・信用創造のモデルの3つを接続し、政策金利から短期金利、利回り曲線、中央銀行・預金、統合政府の予算制約とTVCまでを一つの連続時間モデルで扱う。政策金利の波及、国債の増発や量的緩和が長期金利に与える影響、中央銀行の逆ざや、債務の現在価値が満期構成に依存しないことなどを説明する。"
 paper_position: "この記事は、Vasicek (1977) の数理モデルに、政府の予算制約とTVC、国債市場・中央銀行・信用創造のモデルを接続した統合モデルを、式・前提・記号・導出を中心に早見表として整理した記事です。"
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Oldrich Vasicek"
+  year: 1977
+  title: "An Equilibrium Characterization of the Term Structure（単体および財政IBC・信用創造との統合モデル含む）"
+  source: "Journal of Financial Economics"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

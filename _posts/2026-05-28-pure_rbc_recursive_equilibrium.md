@@ -8,6 +8,13 @@ tags: [RBC, Recursive Equilibrium, DSGE, State Space]
 toc: true
 math: true
 mathjax: true
+catalog:
+  type: "標準RBC・NKモデルの解説"
+  authors: "複数研究・教科書標準モデル"
+  year: 2026
+  title: "Pure RBC Model — Recursive Competitive Equilibrium から状態空間表現まで"
+  source: "標準モデル・統合解説・目次"
+  tag: "一般均衡・RBC/NK・公共投資"
 ---
 
 <!-- MathJax -->

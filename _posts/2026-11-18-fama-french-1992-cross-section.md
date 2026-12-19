@@ -4,6 +4,13 @@ title: "Fama & French (1992) \"The Cross-Section of Expected Stock Returns\"、J
 date: 2026-11-18 00:00:00 +0900
 categories: [金融, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Eugene F. Fama, Kenneth R. French"
+  year: 1992
+  title: "The Cross-Section of Expected Stock Returns"
+  source: "The Journal of Finance"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

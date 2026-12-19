@@ -4,6 +4,13 @@ title: "Arellano (2008) \"Default Risk and Income Fluctuations in Emerging Econo
 date: 2026-11-28 00:00:00 +0900
 categories: [国際金融, ソブリン債務]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Cristina Arellano"
+  year: 2008
+  title: "Default Risk and Income Fluctuations in Emerging Economies"
+  source: "American Economic Review"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

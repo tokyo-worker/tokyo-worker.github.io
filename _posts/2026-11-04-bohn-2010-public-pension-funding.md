@@ -4,6 +4,13 @@ title: "Bohn (2010) \"Should Public Retirement Plans Be Fully Funded?\"、NBER W
 date: 2026-11-04 00:00:00 +0900
 categories: [公共経済学, 年金]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Henning Bohn"
+  year: 2010
+  title: "Should Public Retirement Plans Be Fully Funded?"
+  source: "NBER Working Paper (No. 16409)"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

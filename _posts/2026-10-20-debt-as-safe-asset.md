@@ -6,6 +6,13 @@ categories: [マクロ経済学, 安全資産]
 math: true
 paper_authors: "Brunnermeier, Merkel & Sannikov"
 paper_year: 2022
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Markus K. Brunnermeier, Sebastian A. Merkel, Yuliy Sannikov"
+  year: 2022
+  title: "Debt as Safe Asset"
+  source: "NBER Working Paper (No. 29626)"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

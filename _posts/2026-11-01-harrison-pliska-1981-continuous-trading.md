@@ -4,6 +4,13 @@ title: "Harrison & Pliska (1981) \"Martingales and Stochastic Integrals in the T
 date: 2026-11-01 00:00:00 +0900
 categories: [金融数学, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "J. Michael Harrison, Stanley R. Pliska"
+  year: 1981
+  title: "Martingales and Stochastic Integrals in the Theory of Continuous Trading"
+  source: "Stochastic Processes and their Applications"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

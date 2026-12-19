@@ -4,6 +4,13 @@ title: "Modigliani and Miller (1958) \"The Cost of Capital, Corporation Finance 
 date: 2026-11-08 00:00:00 +0900
 categories: [Finance, Corporate-Finance]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Franco Modigliani, Merton H. Miller"
+  year: 1958
+  title: "The Cost of Capital, Corporation Finance and the Theory of Investment"
+  source: "The American Economic Review"
+  tag: "企業価値(MM・残余利益)"
 ---
 
 {% raw %}

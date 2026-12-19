@@ -4,6 +4,13 @@ title: "Feldstein & Samwick (1997) \"The Economics of Prefunding Social Security
 date: 2026-11-28 00:00:00 +0900
 categories: [公共経済学, 社会保障]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Martin Feldstein, Andrew Samwick"
+  year: 1997
+  title: "The Economics of Prefunding Social Security and Medicare Benefits"
+  source: "NBER Macroeconomics Annual"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

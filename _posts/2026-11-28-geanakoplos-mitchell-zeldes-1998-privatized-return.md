@@ -4,6 +4,13 @@ title: "Geanakoplos, Mitchell & Zeldes (1998) \"Would a Privatized Social Securi
 date: 2026-11-28 00:00:00 +0900
 categories: [公共経済学, 社会保障]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "John Geanakoplos, Olivia S. Mitchell, Stephen P. Zeldes"
+  year: 1998
+  title: "Would a Privatized Social Security System Really Pay a Higher Rate of Return?"
+  source: "Framing the Social Security Debate"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

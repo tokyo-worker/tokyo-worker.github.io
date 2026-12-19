@@ -4,6 +4,13 @@ title: "Harrison & Pliska (1983) \"A Stochastic Calculus Model of Continuous Tra
 date: 2026-11-01 00:00:00 +0900
 categories: [金融数学, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "J. Michael Harrison, Stanley R. Pliska"
+  year: 1983
+  title: "A Stochastic Calculus Model of Continuous Trading: Complete Markets"
+  source: "Stochastic Processes and Their Applications"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

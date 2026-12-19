@@ -4,6 +4,13 @@ title: "He and Krishnamurthy (2012) \"A Model of Capital and Crises\"、Review o
 date: 2026-11-03 00:00:00 +0900
 categories: [金融経済学, 仲介者資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Zhiguo He, Arvind Krishnamurthy"
+  year: 2012
+  title: "A Model of Capital and Crises"
+  source: "Review of Economic Studies"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

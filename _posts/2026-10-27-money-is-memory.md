@@ -6,6 +6,13 @@ categories: [経済学, 貨幣理論]
 math: true
 paper_authors: "Kocherlakota"
 paper_year: 1998
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Narayana R. Kocherlakota"
+  year: 1998
+  title: "Money Is Memory"
+  source: "Journal of Economic Theory"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

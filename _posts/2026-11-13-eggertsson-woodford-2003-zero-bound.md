@@ -4,6 +4,13 @@ title: "Eggertsson & Woodford (2003) \"The Zero Bound on Interest Rates and Opti
 date: 2026-11-13 00:00:00 +0900
 categories: [マクロ経済学, 金融政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Gauti B. Eggertsson, Michael Woodford"
+  year: 2003
+  title: "The Zero Bound on Interest Rates and Optimal Monetary Policy"
+  source: "Brookings Papers on Economic Activity"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

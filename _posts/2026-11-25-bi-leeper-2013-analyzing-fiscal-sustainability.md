@@ -4,6 +4,13 @@ title: "Bi & Leeper (2013) \"Analyzing Fiscal Sustainability\"、Bank of Canada 
 date: 2026-11-25 00:00:00 +0900
 categories: [マクロ経済学, 財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Huixin Bi, Eric M. Leeper"
+  year: 2013
+  title: "Analyzing Fiscal Sustainability"
+  source: "Bank of Canada Working Paper (No. 2013-27)"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

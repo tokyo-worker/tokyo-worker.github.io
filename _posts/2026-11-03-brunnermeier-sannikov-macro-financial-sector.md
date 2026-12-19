@@ -4,6 +4,13 @@ title: "Brunnermeier & Sannikov (2014) \"A Macroeconomic Model with a Financial 
 date: 2026-11-03 00:00:00 +0900
 categories: [経済学, マクロ金融]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Markus K. Brunnermeier, Yuliy Sannikov"
+  year: 2014
+  title: "A Macroeconomic Model with a Financial Sector"
+  source: "American Economic Review"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Jeanne & Rancière (2011) \"The Optimal Level of International Reserves 
 date: 2026-12-01 00:00:00 +0900
 categories: [国際金融, ソブリン債務]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Olivier Jeanne, Romain Rancière"
+  year: 2011
+  title: "The Optimal Level of International Reserves For Emerging Market Countries: A New Formula and Some Applications"
+  source: "Economic Journal"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

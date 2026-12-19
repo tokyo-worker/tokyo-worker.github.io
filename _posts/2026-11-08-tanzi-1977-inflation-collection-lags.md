@@ -4,6 +4,13 @@ title: "Tanzi (1977) \"Inflation, Lags in Collection, and the Real Value of Tax 
 date: 2026-11-08 00:00:00 +0900
 categories: [マクロ経済学, 公共経済学]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Vito Tanzi"
+  year: 1977
+  title: "Inflation, Lags in Collection, and the Real Value of Tax Revenue"
+  source: "IMF Staff Papers"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

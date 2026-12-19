@@ -4,6 +4,13 @@ title: "Feldstein (1974) \"Social Security, Induced Retirement, and Aggregate Ca
 date: 2026-11-28 00:00:00 +0900
 categories: [公共経済学, 社会保障]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Martin Feldstein"
+  year: 1974
+  title: "Social Security, Induced Retirement, and Aggregate Capital Accumulation"
+  source: "Journal of Political Economy"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

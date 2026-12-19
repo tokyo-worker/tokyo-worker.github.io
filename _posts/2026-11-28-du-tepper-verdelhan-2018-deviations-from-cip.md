@@ -4,6 +4,13 @@ title: "Du, Tepper & Verdelhan (2018) \"Deviations from Covered Interest Rate Pa
 date: 2026-11-28 00:00:00 +0900
 categories: [国際金融, 金融規制]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Wenxin Du, Alexander Tepper, Adrien Verdelhan"
+  year: 2018
+  title: "Deviations from Covered Interest Rate Parity"
+  source: "Journal of Finance"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

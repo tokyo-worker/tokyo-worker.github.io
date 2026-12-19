@@ -6,6 +6,13 @@ categories: [金融理論, 金融仲介]
 math: true
 paper_summary: "起業家、多数の貸し手、金融仲介者からなるモデルで、金融仲介が成立する条件を示す。産出を起業家だけが観察でき、起業家の富が限られているとき、罰則を最小にする契約は額面を持つ負債契約になる（命題1）。多数の貸し手が直接監視すると費用が重複するが、監視を仲介者に委任する費用が小さければ仲介が有利であり、投資先が十分に分散していれば委任費用は0に近づく（命題2）。"
 paper_position: "この記事は、この論文の背景にある数理モデルを、式・前提・記号・導出を中心に早見表として整理した記事です。"
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Douglas W. Diamond"
+  year: 1984
+  title: "Financial Intermediation and Delegated Monitoring"
+  source: "The Review of Economic Studies"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

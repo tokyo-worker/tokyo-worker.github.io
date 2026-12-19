@@ -4,6 +4,13 @@ title: "Mehra & Prescott (1985) \"The Equity Premium: A Puzzle\"、Journal of Mo
 date: 2026-11-06 00:00:00 +0900
 categories: [金融経済学, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Rajnish Mehra, Edward C. Prescott"
+  year: 1985
+  title: "The Equity Premium: A Puzzle"
+  source: "Journal of Monetary Economics"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

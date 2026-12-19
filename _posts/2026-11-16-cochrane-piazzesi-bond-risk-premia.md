@@ -4,6 +4,13 @@ title: "Cochrane & Piazzesi (2005) \"Bond Risk Premia\"、American Economic Revi
 date: 2026-11-16 00:00:00 +0900
 categories: [金融経済学, 債券・期間構造]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "John H. Cochrane, Monika Piazzesi"
+  year: 2005
+  title: "Bond Risk Premia"
+  source: "American Economic Review"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

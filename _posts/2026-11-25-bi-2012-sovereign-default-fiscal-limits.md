@@ -4,6 +4,13 @@ title: "Bi (2012) \"Sovereign Default Risk Premia, Fiscal Limits, and Fiscal Pol
 date: 2026-11-25 00:00:00 +0900
 categories: [マクロ経済学, 財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Huixin Bi"
+  year: 2012
+  title: "Sovereign Default Risk Premia, Fiscal Limits, and Fiscal Policy"
+  source: "European Economic Review"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

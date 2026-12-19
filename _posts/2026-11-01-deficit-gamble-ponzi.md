@@ -4,6 +4,13 @@ title: "Ball, Elmendorf & Mankiw (1995) \"The Deficit Gamble\"、NBER Working Pa
 date: 2026-11-01 00:00:00 +0900
 categories: [マクロ経済学, 財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Laurence Ball, Douglas W. Elmendorf, N. Gregory Mankiw"
+  year: 1995
+  title: "The Deficit Gamble"
+  source: "NBER Working Paper (No. 5015)"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

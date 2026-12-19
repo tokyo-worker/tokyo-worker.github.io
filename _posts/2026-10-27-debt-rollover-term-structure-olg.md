@@ -4,6 +4,13 @@ title: "Keiichi Morimoto(2026) \"Debt Rollover and Term Structure in an Overlapp
 date: 2026-10-27 00:00:00 +0900
 categories: [マクロ経済学, 期間構造]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Keiichi Morimoto"
+  year: 2026
+  title: "Debt Rollover and Term Structure in an Overlapping Generations Economy"
+  source: "明治大学 政治経済学部 論文"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

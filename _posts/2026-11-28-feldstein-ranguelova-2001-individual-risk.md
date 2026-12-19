@@ -4,6 +4,13 @@ title: "Feldstein & Ranguelova (2001) \"Individual Risk in an Investment-Based S
 date: 2026-11-28 00:00:00 +0900
 categories: [公共経済学, 社会保障]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Martin Feldstein, Elena Ranguelova"
+  year: 2001
+  title: "Individual Risk in an Investment-Based Social Security System"
+  source: "American Economic Review"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Abel, Mankiw, Summers & Zeckhauser (1989) \"Assessing Dynamic Efficiency
 date: 2026-11-02 00:00:00 +0900
 categories: [経済学, マクロ経済学]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Andrew B. Abel, N. Gregory Mankiw, Lawrence H. Summers, Richard J. Zeckhauser"
+  year: 1989
+  title: "Assessing Dynamic Efficiency: Theory and Evidence"
+  source: "Review of Economic Studies"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

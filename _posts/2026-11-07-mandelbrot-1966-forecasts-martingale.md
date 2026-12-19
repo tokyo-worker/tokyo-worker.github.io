@@ -4,6 +4,13 @@ title: "Mandelbrot (1966) \"Forecasts of Future Prices, Unbiased Markets, and 'M
 date: 2026-11-07 00:00:00 +0900
 categories: [金融経済学, 資産価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Benoit Mandelbrot"
+  year: 1966
+  title: "Forecasts of Future Prices, Unbiased Markets, and 'Martingale' Models"
+  source: "Journal of Business"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

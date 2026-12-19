@@ -4,6 +4,13 @@ title: "Cochrane (2005) \"Money as Stock\"、Journal of Monetary Economics: 数�
 date: 2026-11-24 00:00:00 +0900
 categories: [マクロ経済学, 財政理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "John H. Cochrane"
+  year: 2005
+  title: "Money as Stock"
+  source: "Journal of Monetary Economics"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Lando (1998) \"On Cox Processes and Credit Risky Securities\"、Review o
 date: 2026-11-26 00:00:00 +0900
 categories: [金融工学, 信用リスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "David Lando"
+  year: 1998
+  title: "On Cox Processes and Credit Risky Securities"
+  source: "Review of Derivatives Research"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

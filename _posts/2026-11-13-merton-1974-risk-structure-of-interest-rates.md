@@ -4,6 +4,13 @@ title: "Merton (1974) \"On the Pricing of Corporate Debt: The Risk Structure of 
 date: 2026-11-13 00:00:00 +0900
 categories: [ファイナンス, 負債の評価]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert C. Merton"
+  year: 1974
+  title: "On the Pricing of Corporate Debt: The Risk Structure of Interest Rates"
+  source: "Journal of Finance"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

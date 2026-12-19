@@ -4,6 +4,13 @@ title: "Harrison & Kreps (1979) \"Martingales and Arbitrage in Multiperiod Secur
 date: 2026-11-01 00:00:00 +0900
 categories: [ファイナンス, 裁定価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "J. Michael Harrison, David M. Kreps"
+  year: 1979
+  title: "Martingales and Arbitrage in Multiperiod Securities Markets"
+  source: "Journal of Economic Theory"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Miller and Modigliani (1961) \"Dividend Policy, Growth, and the Valuatio
 date: 2026-11-07 00:00:00 +0900
 categories: [財務・金融, 配当政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Merton H. Miller, Franco Modigliani"
+  year: 1961
+  title: "Dividend Policy, Growth, and the Valuation of Shares"
+  source: "The Journal of Business"
+  tag: "企業価値(MM・残余利益)"
 ---
 
 {% raw %}

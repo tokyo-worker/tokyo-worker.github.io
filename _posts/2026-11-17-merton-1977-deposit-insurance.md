@@ -4,6 +4,13 @@ title: "Merton (1977) \"An Analytic Derivation of the Cost of Deposit Insurance 
 date: 2026-11-17 00:00:00 +0900
 categories: [金融, 預金保険・オプション価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert C. Merton"
+  year: 1977
+  title: "An Analytic Derivation of the Cost of Deposit Insurance and Loan Guarantees: An Application of Modern Option Pricing Theory"
+  source: "Journal of Banking & Finance"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

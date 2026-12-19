@@ -4,6 +4,13 @@ title: "Arrow and Debreu (1954) \"Existence of an Equilibrium for a Competitive 
 date: 2026-11-07 00:00:00 +0900
 categories: [経済学, 一般均衡理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Kenneth J. Arrow, Gerard Debreu"
+  year: 1954
+  title: "Existence of an Equilibrium for a Competitive Economy"
+  source: "Econometrica"
+  tag: "一般均衡・RBC/NK・公共投資"
 ---
 
 {% raw %}

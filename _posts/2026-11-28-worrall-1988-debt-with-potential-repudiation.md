@@ -4,6 +4,13 @@ title: "Worrall (1988) \"Debt with Potential Repudiation\"、Konstanz Diskussion
 date: 2026-11-28 00:00:00 +0900
 categories: [国際金融, ソブリン債務]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Tim Worrall"
+  year: 1988
+  title: "Debt with Potential Repudiation"
+  source: "Konstanz Diskussionsbeiträge"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Krugman (1998) \"It's Baaack: Japan's Slump and the Return of the Liquid
 date: 2026-11-12 00:00:00 +0900
 categories: [マクロ経済学, 金融政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Paul R. Krugman"
+  year: 1998
+  title: "It's Baaack: Japan's Slump and the Return of the Liquidity Trap"
+  source: "Brookings Papers on Economic Activity"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

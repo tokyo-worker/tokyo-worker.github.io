@@ -4,6 +4,13 @@ title: "Cagan (1956) \"The Monetary Dynamics of Hyperinflation\"、Studies in th
 date: 2026-11-15 00:00:00 +0900
 categories: [マクロ経済学, 貨幣理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Phillip Cagan"
+  year: 1956
+  title: "The Monetary Dynamics of Hyperinflation"
+  source: "Studies in the Quantity Theory of Money"
+  tag: "貨幣・インフレ・ZLB"
 ---
 
 {% raw %}

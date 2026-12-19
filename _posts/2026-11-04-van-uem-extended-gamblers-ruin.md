@@ -4,6 +4,13 @@ title: "Theo van Uem (2023) \"Extended Gambler's Ruin Problem\"、arXiv:1301.270
 date: 2026-11-04 00:00:00 +0900
 categories: [数学, 確率論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Theo van Uem"
+  year: 2023
+  title: "Extended Gambler's Ruin Problem"
+  source: "arXiv:1301.2702"
+  tag: "その他・新着(分類前)"
 ---
 
 {% raw %}

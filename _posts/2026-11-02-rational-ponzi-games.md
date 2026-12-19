@@ -4,6 +4,13 @@ title: "O'Connell & Zeldes (1988) \"Rational Ponzi Games\"、International Econo
 date: 2026-11-02 00:00:00 +0900
 categories: [経済学, マクロ経済学]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Stephen A. O'Connell, Stephen P. Zeldes"
+  year: 1988
+  title: "Rational Ponzi Games"
+  source: "International Economic Review"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

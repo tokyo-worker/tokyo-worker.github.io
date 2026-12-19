@@ -4,6 +4,13 @@ title: "Vayanos & Vila (2009) \"A Preferred-Habitat Model of the Term Structure 
 date: 2026-11-03 00:00:00 +0900
 categories: [ファイナンス, 債券・期間構造]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Dimitri Vayanos, Jean-Luc Vila"
+  year: 2009
+  title: "A Preferred-Habitat Model of the Term Structure of Interest Rates"
+  source: "NBER Working Paper (No. 15487)"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

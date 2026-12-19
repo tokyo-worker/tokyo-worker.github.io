@@ -4,6 +4,13 @@ title: "Fama (1970) \"Efficient Capital Markets: A Review of Theory and Empirica
 date: 2026-11-06 00:00:00 +0900
 categories: [金融理論, 市場の効率性]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Eugene F. Fama"
+  year: 1970
+  title: "Efficient Capital Markets: A Review of Theory and Empirical Work"
+  source: "The Journal of Finance"
+  tag: "資産価格(均衡・効率的市場・ファクター)"
 ---
 
 {% raw %}

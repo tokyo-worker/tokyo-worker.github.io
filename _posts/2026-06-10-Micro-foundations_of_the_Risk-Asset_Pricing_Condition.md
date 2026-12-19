@@ -3,6 +3,13 @@ layout: post
 title: "統合政府IBCモデルにおけるリスク資産価格評価条件（式4）の数理的ミクロ基礎づけ"
 date: 2026-06-10 01:00:00 +0900
 categories: economics
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "オリジナル理論導出（統合政府IBCモデル関連）"
+  year: 2026
+  title: "統合政府IBCモデルにおけるリスク資産価格評価条件（式4）の数理的ミクロ基礎づけ"
+  source: "標準モデル・統合解説・目次"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 # Micro-foundations of the Risk-Asset Pricing Condition: A Theoretical Minimum

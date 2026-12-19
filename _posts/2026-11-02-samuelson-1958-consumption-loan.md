@@ -4,6 +4,13 @@ title: "Samuelson (1958) \"An Exact Consumption-Loan Model of Interest with or w
 date: 2026-11-02 00:00:00 +0900
 categories: [経済学, 世代重複モデル]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Paul A. Samuelson"
+  year: 1958
+  title: "An Exact Consumption-Loan Model of Interest with or without the Social Contrivance of Money"
+  source: "Journal of Political Economy"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

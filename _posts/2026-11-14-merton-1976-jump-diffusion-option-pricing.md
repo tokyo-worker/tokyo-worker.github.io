@@ -4,6 +4,13 @@ title: "Merton (1976) \"Option Pricing When Underlying Stock Returns Are Discont
 date: 2026-11-14 00:00:00 +0900
 categories: [ファイナンス, オプション価格理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert C. Merton"
+  year: 1976
+  title: "Option Pricing When Underlying Stock Returns Are Discontinuous"
+  source: "Journal of Financial Economics"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

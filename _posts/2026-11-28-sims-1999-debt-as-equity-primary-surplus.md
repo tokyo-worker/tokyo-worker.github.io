@@ -4,6 +4,13 @@ title: "Sims (1999) \"Domestic Currency Denominated Government Debt as Equity in
 date: 2026-11-28 00:00:00 +0900
 categories: [マクロ経済学, 物価水準の財政理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Christopher A. Sims"
+  year: 1999
+  title: "Domestic Currency Denominated Government Debt as Equity in the Primary Surplus"
+  source: "Econometric Society Latin American Meetings 会議論文"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

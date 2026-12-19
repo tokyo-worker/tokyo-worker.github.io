@@ -4,6 +4,13 @@ title: "Duffie & Singleton (1999) \"Modeling Term Structures of Defaultable Bond
 date: 2026-11-26 00:00:00 +0900
 categories: [金融工学, 信用リスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Darrell Duffie, Kenneth J. Singleton"
+  year: 1999
+  title: "Modeling Term Structures of Defaultable Bonds"
+  source: "The Review of Financial Studies"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

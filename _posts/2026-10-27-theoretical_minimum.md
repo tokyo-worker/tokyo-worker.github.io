@@ -4,6 +4,13 @@ title: "詭弁の数理モデル：Theoretical Minimum"
 date: 2026-10-28 00:00:00 +0900
 categories: [数理モデル, 意思決定論]
 math: true
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "オリジナル理論導出（Arrow 1951 等を参照）"
+  year: 2026
+  title: "詭弁の数理モデル：Theoretical Minimum"
+  source: "標準モデル・統合解説・目次"
+  tag: "その他・新着(分類前)"
 ---
 
 # 詭弁の数理モデル：評価軸切り替えと論理的正当化のメカニズム

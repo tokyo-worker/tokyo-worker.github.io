@@ -4,6 +4,13 @@ title: "Jarrow & Yildirim (2003) \"Pricing Treasury Inflation Protected Securiti
 date: 2026-11-15 00:00:00 +0900
 categories: [ファイナンス, 期間構造・インフレ連動債]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Robert Jarrow, Yildiray Yildirim"
+  year: 2003
+  title: "Pricing Treasury Inflation Protected Securities and Related Derivatives using an HJM Model"
+  source: "Journal of Financial and Quantitative Analysis"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

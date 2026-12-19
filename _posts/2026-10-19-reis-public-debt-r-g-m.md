@@ -6,6 +6,13 @@ categories: [経済学, 財政・マクロ経済]
 math: true
 paper_authors: "Reis"
 paper_year: 2021
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Ricardo Reis"
+  year: 2021
+  title: "The constraint on public debt when r < g but g < m"
+  source: "BIS Working Papers (No. 939)"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

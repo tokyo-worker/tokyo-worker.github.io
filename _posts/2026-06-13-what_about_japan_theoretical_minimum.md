@@ -4,6 +4,13 @@ title: "What about Japan?(日本の財政・金融抑圧)：Theoretical Minimum 
 date: 2026-06-13 00:00:00 +0900
 categories: [macroeconomics, fiscal_theory, financial_repression]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Yi-Li Chien, Harold L. Cole, Hanno Lustig"
+  year: 2023
+  title: "What about Japan?"
+  source: "NBER Working Paper (No. 31850)"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 # "What about Japan?"(日本の財政・金融抑圧)

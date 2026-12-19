@@ -4,6 +4,13 @@ title: "Jiang, Lustig, Van Nieuwerburgh & Xiaolan (2024) \"The U.S. Public Debt 
 date: 2026-11-19 00:00:00 +0900
 categories: [金融, 財政]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Zhengyang Jiang, Hanno Lustig, Stijn Van Nieuwerburgh, Mindy Z. Xiaolan"
+  year: 2024
+  title: "The U.S. Public Debt Valuation Puzzle"
+  source: "Econometrica"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

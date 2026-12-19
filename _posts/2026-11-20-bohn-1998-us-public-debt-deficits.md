@@ -4,6 +4,13 @@ title: "Bohn (1998) \"The Behavior of U.S. Public Debt and Deficits\"、Quarterl
 date: 2026-11-20 00:00:00 +0900
 categories: [マクロ経済学, 財政政策]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Henning Bohn"
+  year: 1998
+  title: "The Behavior of U.S. Public Debt and Deficits"
+  source: "Quarterly Journal of Economics"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

@@ -4,6 +4,13 @@ title: "Diamond (1965) \"National Debt in a Neoclassical Growth Model\"、Americ
 date: 2026-11-02 00:00:00 +0900
 categories: [マクロ経済学, 財政・公債]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Peter A. Diamond"
+  year: 1965
+  title: "National Debt in a Neoclassical Growth Model"
+  source: "American Economic Review"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

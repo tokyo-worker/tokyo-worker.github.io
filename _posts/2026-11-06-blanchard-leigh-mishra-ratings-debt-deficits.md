@@ -4,6 +4,13 @@ title: "Blanchard, Leigh & Mishra (2026) \"Ratings, Debt, and Deficits: An Explo
 date: 2026-11-06 00:00:00 +0900
 categories: [マクロ経済学, 財政・ソブリン格付け]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Olivier J. Blanchard, Daniel Leigh, Prachi Mishra"
+  year: 2026
+  title: "Ratings, Debt, and Deficits: An Exploration"
+  source: "NBER Working Paper (No. 35956)"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

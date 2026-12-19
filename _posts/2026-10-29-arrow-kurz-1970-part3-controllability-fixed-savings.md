@@ -4,6 +4,13 @@ title: "Arrow & Kurz (1970) \"Public Investment, the Rate of Return, and Optimal
 date: 2026-10-29 00:00:00 +0900
 categories: [経済学, 公共経済学]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Kenneth J. Arrow, Mordecai Kurz"
+  year: 1970
+  title: "Public Investment, the Rate of Return, and Optimal Fiscal Policy（単行本・第1〜5部）"
+  source: "The Johns Hopkins Press for RFF"
+  tag: "一般均衡・RBC/NK・公共投資"
 ---
 
 {% raw %}
