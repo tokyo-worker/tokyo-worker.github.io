@@ -24,6 +24,12 @@
           </a>
         </li>
 
+        <li class="nav-item">
+          <a class="nav-link{% if page.url == '/articles/' %} active{% endif %}" href="{{ '/articles/' | relative_url }}">
+            <i class="fas fa-table mr-1"></i> 記事一覧
+          </a>
+        </li>
+
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle{% if page.url == '/papers/' or page.url == '/paper-tree/' or page.layout == 'guide' or page.url == '/guides/' or page.guide_id %} active{% endif %}" href="#" id="papersDropdown" role="button"
              data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
