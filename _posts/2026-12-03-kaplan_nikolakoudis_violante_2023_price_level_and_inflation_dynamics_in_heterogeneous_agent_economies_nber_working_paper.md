@@ -4,6 +4,13 @@ title: "Kaplan, Nikolakoudis & Violante (2023) \"Price Level and Inflation Dynam
 date: 2026-12-03 00:00:00 +0900
 categories: [マクロ経済学, 物価水準の財政理論・異質的主体モデル]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Greg Kaplan, George Nikolakoudis, Giovanni L. Violante"
+  year: 2023
+  title: "Price Level and Inflation Dynamics in Heterogeneous Agent Economies"
+  source: "NBER Working Paper No. 31433 (Revised August 2026)"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}

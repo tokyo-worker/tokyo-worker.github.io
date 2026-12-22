@@ -4,6 +4,13 @@ title: "Longstaff, Pan, Pedersen & Singleton (2011) \"How Sovereign Is Sovereign
 date: 2026-12-05 00:00:00 +0900
 categories: [Macroeconomics, Credit Risk]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Francis A. Longstaff, Jun Pan, Lasse H. Pedersen, Kenneth J. Singleton"
+  year: 2011
+  title: "How Sovereign Is Sovereign Credit Risk?"
+  source: "American Economic Journal: Macroeconomics (Vol. 3, No. 2, pp. 75?103) / NBER Working Paper No. 13658"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

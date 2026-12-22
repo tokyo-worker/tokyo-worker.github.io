@@ -8,6 +8,13 @@ template_version: v16
 generated_by:
 generated_on: 2026-12-11
 verified: []
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "独自定式化（Theoretical Minimum）"
+  year: 2026
+  title: "信用創造の理論的最小限モデル"
+  source: "Theoretical Minimum / template_version: v16"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

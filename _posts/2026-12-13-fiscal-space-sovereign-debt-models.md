@@ -14,6 +14,13 @@ source_ai: Gemini
 source_date: 2026-12-12
 related_papers: ["Sargent & Wallace (1981)", "Leeper (1991)", "Sims (1994)", "Bohn (1998)", "Ghosh, Kim, Mendoza, Ostry & Qureshi (2013)", "Na, Schmitt-Grohé, Uribe & Yue (2018)", "Blanchard (2019)", "Mian, Straub & Sufi (2021)", "Reis (2021)", "Brunnermeier, Merkel & Sannikov (2024)", "Jiang, Lustig, Van Nieuwerburgh & Xiaolan (2024)", "Angeletos, Lian & Wolf (2024)"]
 related_posts: []
+catalog:
+  type: "数理モデル早見表・検証ノート"
+  authors: "Gemini / Claude（AI Q&A検証）"
+  year: 2026
+  title: "自国通貨建て国債の財政余力をめぐる主流派マクロの定式化：数理モデル早見表"
+  source: "template: ai-qa-v1 (base: v16), generated_by: Claude Sonnet 5.5, verified: []"
+  tag: "マクロ経済学, 財政"
 ---
 
 {% raw %}

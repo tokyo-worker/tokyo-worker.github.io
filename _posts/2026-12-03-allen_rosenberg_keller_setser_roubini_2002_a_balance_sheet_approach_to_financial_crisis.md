@@ -4,6 +4,13 @@ title: "Allen, Rosenberg, Keller, Setser & Roubini (2002) \"A Balance Sheet Appr
 date: 2026-12-03 00:00:00 +0900
 categories: [国際金融論, 金融危機・バランスシート分析]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Mark Allen, Christoph Rosenberg, Christian Keller, Brad Setser, Nouriel Roubini"
+  year: 2002
+  title: "A Balance Sheet Approach to Financial Crisis"
+  source: "IMF Working Paper No. WP/02/210"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

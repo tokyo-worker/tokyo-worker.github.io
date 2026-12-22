@@ -4,6 +4,13 @@ title: "Arawatari & Ueda (2026) \"Who Holds the Debt? Growth, Interest Rate, and
 date: 2026-12-03 00:00:00 +0900
 categories: [マクロ経済学, 主権債務・デフォルト]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Ryo Arawatari, Kozo Ueda"
+  year: 2026
+  title: "Who Holds the Debt? Growth, Interest Rate, and Default"
+  source: "CIGS Working Paper Series No. 26-025E"
+  tag: "r＜g・OLG・公債バブル"
 ---
 
 {% raw %}

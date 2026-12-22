@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini 3 Flash
 generated_on: 2026-12-22
 verified: []
+catalog:
+  type: "論文数理モデル解説"
+  authors: "John Maynard Keynes"
+  year: 1930
+  title: "Keynes (1930) \"Economic Possibilities for our Grandchildren\"、Essays in Persuasion: 数理モデル"
+  source: "Essays in Persuasion, W. W. Norton & Co., 1963 (初出1930年), pp. 358–373（template: v16, generated_by: Gemini 3 Flash, verified: []）"
+  tag: "マクロ経済学, 経済成長"
 ---
 
 {% raw %}

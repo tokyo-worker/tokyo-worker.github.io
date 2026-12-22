@@ -8,6 +8,13 @@ source_type: translation
 original_author: "John H. Cochrane"
 original_title: "Inflation, Monetary and Fiscal Policy, and Japan"
 original_date: 2024-05-27
+catalog:
+  type: "翻訳・コンファレンスペーパー"
+  authors: "John H. Cochrane"
+  year: 2024
+  title: "インフレ、金融・財政政策、そして日本（ジョン・H・コクラン）"
+  source: "日銀IMESコンファレンス（2024-05-27?28）／原題: Inflation, Monetary and Fiscal Policy, and Japan（template: translation, verified: 未記入）"
+  tag: "マクロ経済学, 金融政策, 財政理論"
 ---
 
 {% raw %}

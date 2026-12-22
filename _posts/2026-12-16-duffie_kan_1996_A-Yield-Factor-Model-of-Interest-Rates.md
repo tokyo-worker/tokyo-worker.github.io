@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini
 generated_on: 2026-12-16
 verified: []
+catalog:
+  type: "論文数理モデル解説"
+  authors: "Darrell Duffie, Rui Kan"
+  year: 1996
+  title: "Duffie & Kan (1996) \"A Yield-Factor Model of Interest Rates\"、Mathematical Finance: 数理モデル"
+  source: "Mathematical Finance, Vol. 6, No. 4, pp. 379?406（template: v16, verified: []）"
+  tag: "金融工学, 期間構造モデル"
 ---
 
 {% raw %}

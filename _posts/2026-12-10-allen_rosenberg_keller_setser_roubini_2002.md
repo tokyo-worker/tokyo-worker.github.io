@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini 3 Flash
 generated_on: 2026-12-10
 verified: []
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Mark Allen, Christoph Rosenberg, Christian Keller, Brad Setser, Nouriel Roubini"
+  year: 2002
+  title: "A Balance Sheet Approach to Financial Crisis"
+  source: "IMF Working Paper (WP/02/210) / template_version: v16"
+  tag: "安全資産・金融仲介"
 ---
 
 {% raw %}

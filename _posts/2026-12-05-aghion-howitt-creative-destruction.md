@@ -4,6 +4,13 @@ title: "Aghion & Howitt (1992) \"A Model of Growth Through Creative Destruction\
 date: 2026-12-05 00:00:00 +0900
 categories: [経済成長, 内生的成長理論]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Philippe Aghion, Peter Howitt"
+  year: 1992
+  title: "A Model of Growth Through Creative Destruction"
+  source: "Econometrica (Vol. 60, No. 2, pp. 323?351) / NBER Working Paper No. 3223"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

@@ -5,6 +5,13 @@ date: 2026-12-03 00:00:00 +0900
 categories: [マクロファイナンス, 公的年金・ソブリンリスク]
 math: true
 excerpt_separator: ""
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "複数研究の統合モデル（Gray, Merton & Bodie 2007, Chien, Cole & Lustig 2025, Merton 1977, Abel 2001, Feldstein & Ranguelova 2001, Jiang et al. 2024 等）"
+  year: 2026
+  title: "ソブリン・ファンドによる公的年金給付の最適カバー率：数理モデルと設例"
+  source: "標準モデル・統合解説・目次（v8）"
+  tag: "年金積立・ソブリンファンド・政府バランスシート"
 ---
 
 {% raw %}

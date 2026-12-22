@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Claude Sonnet 5.5
 generated_on: 2026-12-10
 verified: []
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Oleg Itskhoki, Dmitry Mukhin"
+  year: 2021
+  title: "Exchange Rate Disconnect in General Equilibrium"
+  source: "Journal of Political Economy (Vol. 129, No. 8, pp. 2183?2232) / template_version: v16"
+  tag: "内生成長・最適課税・国際マクロ調整"
 ---
 
 {% raw %}

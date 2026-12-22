@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini 3 Flash
 generated_on: 2026-12-11
 verified: []
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "独自定式化（Theoretical Minimum・v2拡張）"
+  year: 2026
+  title: "国債の発行市場・流通市場と中央銀行：数理モデル"
+  source: "Theoretical Minimum（信用創造モデルの拡張） / template_version: v16"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

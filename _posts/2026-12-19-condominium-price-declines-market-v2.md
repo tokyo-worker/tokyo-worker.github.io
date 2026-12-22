@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini
 generated_on: 2026-12-19
 verified: []
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "牧野知弘（対談ベース数理化）"
+  year: 2026
+  title: "マンション市場の下落相場と「ワニの口」動学：理論的最小限モデル"
+  source: "ダイヤモンド公式チャンネル対談ベース／二重待ち行列×ワニの口（template: v16, verified: []）"
+  tag: "不動産経済学, 数理モデル"
 ---
 
 {% raw %}

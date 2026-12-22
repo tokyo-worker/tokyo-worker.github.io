@@ -4,6 +4,13 @@ title: "Pan & Singleton (2008) \"Default and Recovery Implicit in the Term Struc
 date: 2026-12-05 00:00:00 +0900
 categories: [金融工学・信用リスク, ソブリンCDS・期間構造]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Jun Pan, Kenneth J. Singleton"
+  year: 2008
+  title: "Default and Recovery Implicit in the Term Structure of Sovereign CDS Spreads"
+  source: "The Journal of Finance (Vol. 63, No. 5, pp. 2345?2384)"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

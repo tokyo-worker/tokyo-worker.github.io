@@ -4,6 +4,13 @@ title: "Ang, Bekaert & Wei (2008) \"The Term Structure of Real Rates and Expecte
 date: 2026-12-02 00:00:00 +0900
 categories: [金融経済学, 期間構造]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Andrew Ang, Geert Bekaert, Min Wei"
+  year: 2008
+  title: "The Term Structure of Real Rates and Expected Inflation"
+  source: "Journal of Finance (Vol. 63, No. 2, pp. 797?849) / NBER Working Paper No. 12930"
+  tag: "期間構造・債券"
 ---
 
 {% raw %}

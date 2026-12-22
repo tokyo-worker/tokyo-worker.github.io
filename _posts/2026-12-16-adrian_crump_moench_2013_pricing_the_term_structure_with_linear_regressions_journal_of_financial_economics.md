@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini 3 Flash
 generated_on: 2026-12-16
 verified: []
+catalog:
+  type: "論文数理モデル解説"
+  authors: "Tobias Adrian, Richard K. Crump, Emanuel Moench"
+  year: 2013
+  title: "Adrian, Crump & Moench (2013) \"Pricing the Term Structure with Linear Regressions\"、Journal of Financial Economics: 数理モデル"
+  source: "Journal of Financial Economics, Vol. 110, No. 1, pp. 110?138（template: v16, verified: []）"
+  tag: "金融経済学, 金利の期間構造"
 ---
 
 {% raw %}

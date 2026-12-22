@@ -4,6 +4,13 @@ title: "Gray, Merton & Bodie (2007) \"Contingent Claims Approach to Measuring an
 date: 2026-11-16 00:00:00 +0900
 categories: [金融, ソブリン信用リスク]
 math: true
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "Dale F. Gray, Robert C. Merton, Zvi Bodie"
+  year: 2007
+  title: "Contingent Claims Approach to Measuring and Managing Sovereign Credit Risk"
+  source: "Journal of Investment Management (Vol. 5, No. 4, pp. 5?28) ※付録A.2 Step 1途中で切れ"
+  tag: "無裁定・オプション・偶発請求権"
 ---
 
 {% raw %}

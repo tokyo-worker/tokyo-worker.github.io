@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Gemini 3 Flash
 generated_on: 2026-12-19
 verified: []
+catalog:
+  type: "特定の理論テーマ・独自モデル定式化"
+  authors: "統合モデル（信用創造×二重待ち行列）"
+  year: 2026
+  title: "信用創造×二重待ち行列：不動産市場の拡大・収縮と信用循環の理論的最小限モデル"
+  source: "信用創造レイヤー×二重待ち行列結合モデル（template: v16, verified: []）"
+  tag: "不動産経済学, 金融論, 数理モデル"
 ---
 
 {% raw %}

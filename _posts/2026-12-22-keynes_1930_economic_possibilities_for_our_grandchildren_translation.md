@@ -8,6 +8,13 @@ source_type: translation
 original_author: "John Maynard Keynes"
 original_title: "Economic Possibilities for our Grandchildren"
 original_date: 1930-10-01
+catalog:
+  type: "翻訳・エッセイ"
+  authors: "John Maynard Keynes"
+  year: 1930
+  title: "われわれの孫たちの経済的可能性（ジョン・メイナード・ケインズ）"
+  source: "Essays in Persuasion, W. W. Norton & Co., 1963, pp. 358–373（初出1930-10-01）／原題: Economic Possibilities for our Grandchildren（source_type: translation, verified: 未記入）"
+  tag: "マクロ経済学, 経済成長, 経済思想"
 ---
 
 {% raw %}

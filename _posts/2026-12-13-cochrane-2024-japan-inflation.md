@@ -8,6 +8,13 @@ template_version: v16
 generated_by: Claude Sonnet 5.5
 generated_on: 2026-12-13
 verified: []
+catalog:
+  type: "単一論文・書籍解説"
+  authors: "John H. Cochrane"
+  year: 2024
+  title: "Inflation, Monetary and Fiscal Policy, and Japan"
+  source: "BOJ-IMES Conference Paper / template_version: v16"
+  tag: "財政の持続可能性・公債評価"
 ---
 
 {% raw %}
